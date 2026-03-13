@@ -1,0 +1,4 @@
+COURSE ADDED -> ID: 101, Name: Java Basics, Max Seats: 2, Enrolled: 0
+COURSE ADDED -> ID: 102, Name: Data Structures, Max Seats: 1, Enrolled: 0
+ENROLLMENT -> Course ID: 101, Student ID: 1, Student Name: Aman
+ENROLLMENT -> Course ID: 101, Student ID: 2, Student Name: Riya
